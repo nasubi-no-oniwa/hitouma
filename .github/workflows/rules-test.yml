@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
       - name: 試し用のルールを作る
         run: |
           node -e 'const fs=require("fs");fs.writeFileSync(process.env.RUNNER_TEMP+"/database.rules.json",JSON.stringify({rules:{".read":false,".write":false,hitouma:JSON.parse(fs.readFileSync("database.rules.hitouma.json","utf8"))}}))'
